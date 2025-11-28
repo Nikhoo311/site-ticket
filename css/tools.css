@@ -1,0 +1,36 @@
+@font-face {
+    font-family: "Roboto-Regular";
+    src: url("../fonts/Roboto-Regular.ttf");
+}
+@font-face {
+    font-family: "Roboto-Bold";
+    src: url("../fonts/Roboto-Bold.ttf");
+}
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Roboto-Regular;
+}
+body {
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+:root {
+    --dark-gray-nav: #1d1d1d2f;
+    --dark-gray: #1d1d1d7f;
+    --medium-dark-gray: #000000de;
+    --very-dark-gray: #222222;
+    --white: white;
+    --white-smoke: #f5f5f5;
+    --light-gray: rgba(226, 226, 226, 0.335);
+    --blue: #3789b9;
+    --blue-light: #5ab4e8;
+    --green: #5A7C43;
+    --green-light: #7FAD5F;
+    --red: #dd3333;
+    --red-light: rgb(255, 85, 85);
+    --light-gray-border:rgba(0, 0, 0, 0.315);
+    --light-white-border:rgba(255, 255, 255, 0.315);
+}

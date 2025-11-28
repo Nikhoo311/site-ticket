@@ -1,0 +1,386 @@
+.pop-up-login-background,
+.pop-up-signin-background,
+.pop-up-add-ticket-background {
+    position: fixed;
+    z-index: 8;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: none;
+}
+.pop-up-login-container,
+.pop-up-signin-container,
+.pop-up-add-ticket-container {
+    background-color: var(--very-dark-gray);
+    border-radius: 16px;
+    padding: 15px;
+    width: fit-content;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+}
+.pop-up-title-login,
+.pop-up-title-signin,
+.pop-up-title-add-ticket {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+.pop-up-title-login i,
+.pop-up-title-signin i,
+.pop-up-title-add-ticket i {
+    margin-left: auto;
+    font-size: 25px;
+    cursor: pointer;
+    &:hover {
+        color: var(--red-light);
+    }
+}
+.label-login,
+.label-signin {
+    margin-top: 10px;
+    width: 100%;
+    height: 35px;
+}
+.input-create-ticket {
+    margin-top: 10px;
+    width: 100%;
+    height: 35px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    padding-left: 10px;
+    font-size: 15px;
+    background-color: var(--light-gray-border);
+    color: rgba(255, 255, 255, 0.652);
+}
+textarea.input-create-ticket {
+    padding: 10px;
+    height: 100px;
+    resize: none;
+}
+
+.remark-ticket {
+    padding: 10px;
+    height: 100px;
+    resize: none;
+    outline: none;
+}
+
+.label-login input,
+.label-signin input {
+    height: 100%;
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    padding-left: 10px;
+    font-size: 15px;
+    background-color: var(--light-gray-border);
+    color: rgba(255, 255, 255, 0.652);
+}
+.label-login input::placeholder,
+.label-signin input::placeholder,
+.input-create-ticket::placeholder {
+    color: rgba(255, 255, 255, 0.652);
+}
+.label-login input:focus,
+.label-signin input:focus,
+.input-create-ticket:focus {
+    background-color: rgb(73, 72, 72);
+}
+
+.btn-pop-up-login,
+.btn-pop-up-signin2,
+#btn-reporting,
+.btn-submit {
+    border: none;
+    cursor: pointer;
+    background-color: var(--blue);
+    padding: 8px;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    transition: 0.1s;
+    margin-top: 15px;
+    &:hover {
+        background-color: var(--blue-light);
+        transition: 0.1s;
+    }
+}
+.btn-pop-up-signin,
+.btn-pop-up-login2 {
+    border: none;
+    cursor: pointer;
+    background-color: var(--green);
+    padding: 8px;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: 0.1s;
+    &:hover {
+        background-color: var(--green-light);
+        transition: 0.1s;
+    }
+}
+
+/*Filter container*/
+.filter-container {
+    width: 100%;
+    display: flex;
+    margin-top: 50px;
+}
+.filter-container form {
+    margin-right: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.filter-container form select {
+    width: 400px;
+    font-size: 16px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid var(--light-gray-border);
+    outline: none;
+    background: none;
+    transition: 0.2s;
+}
+.filter-container form select:first-child {
+    margin-bottom: 10px;
+}
+.filter-container form .label-input-search {
+    width: 400px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid var(--light-gray-border);
+    outline: none;
+    background: none;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    transition: 0.2s;
+}
+.filter-container form .label-input-search i {
+    color: var(--light-gray-border);
+    background-color: rgb(224, 224, 224);
+    cursor: pointer;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.1s;
+    padding-right: 8px;
+    padding-left: 8px;
+    border-radius: 0px 4px 4px 0px;
+    width: 37px;
+}
+.filter-container form .label-input-search i:hover {
+    background-color: var(--light-gray-border);
+    color: rgb(224, 224, 224);
+    transition: 0.1s;
+}
+.filter-container form .input-search {
+    height: 100%;
+    width: 100%;
+    padding-left: 8px;
+    border: none;
+    outline: none;
+    background: none;
+    font-size: 16px;
+    border-right: 1px solid var(--light-gray-border);
+}
+
+/*Ticket Tab*/
+.tab-ticket-container {
+    width: 100%;
+    margin-top: 100px;
+}
+.tab-ticket-container table {
+    border-collapse: collapse;
+    border: 1px solid var(--light-gray-border);
+    width: 100%;
+}
+
+.tab-ticket-container table thead th {
+    background-color: var(--medium-dark-gray);
+    color: var(--white);
+    font-weight: 500 !important;
+}
+
+.checked-isPriority,
+.checked-closingDate {
+    width: 20px;
+    height: 20px;
+    
+}
+
+.tab-ticket-container table tr,
+.tab-ticket-container table th,
+.tab-ticket-container table td {
+    border: 1px solid var(--light-gray-border);
+    padding: 8px;
+}
+.td-center {
+    text-align: center;
+}
+.title-tab {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 15px;
+}
+.title-tab #btn-open-reporting {
+    margin-left: auto;
+    border: none;
+    cursor: pointer;
+    background-color: var(--blue);
+    padding: 8px;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    transition: 0.1s;
+    &:hover {
+        background-color: var(--blue-light);
+        transition: 0.1s;
+    }
+}
+
+.successMsg {
+    width: 100%;
+    padding: 8px;
+    height: 35px;
+    background-color: var(--green);
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    margin-top: 5px;
+    display: none;
+    text-align: center;
+}
+.errorMsg {
+    width: 100%;
+    padding: 8px;
+    height: 35px;
+    background-color: var(--red);
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    display: none;
+    margin-top: 5px;
+    text-align: center;
+}
+.empty-tab-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    height: 35px;
+    background-color: var(--red);
+    border: 2px solid var(--red-light);
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    margin-top: 5px;
+    padding-left: 10px;
+}
+
+@media screen and (max-width: 875px) {
+    .filter-container {
+        flex-direction: column;
+    }
+    .btn-submit {
+        margin-top: 10px;
+        width: 400px !important;
+    }
+    .label-input-search {
+        margin-top: 10px;
+    }
+    .filter-container form {
+        margin-right: 0;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .filter-container {
+        flex-direction: column;
+        width: 100% !important;
+    }
+    .btn-submit {
+        width: 100% !important;
+    }
+    .label-input-search {
+        width: 100% !important;
+    }
+    .filter-container select {
+        width: 100% !important;
+    }
+    .pop-up-login-container,
+    .pop-up-signin-container,
+    .pop-up-add-ticket-container {
+        width: calc(100vw - 40px) !important;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .tab-ticket-container table {
+        border: none;
+    }
+    .tab-ticket-container table tbody,
+    .tab-ticket-container table tr,
+    .tab-ticket-container table th,
+    .tab-ticket-container table td {
+        display: block;
+    }
+    .tab-ticket-container thead {
+        display: none;
+    }
+
+    .tab-ticket-container td {
+        text-align: right;
+        position: relative;
+        background-color: var(--white);
+    }
+
+    .tab-ticket-container td:nth-child(odd) {
+        background-color: #eeeeee;
+        padding-left: 40%;
+    }
+
+    .tab-ticket-container td::before {
+        content: attr(data-label);
+        position: absolute;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: 30%;
+
+        background-color: var(--medium-dark-gray);
+        color: var(--white);
+        text-align: left;
+        font-weight: 500;
+
+        display: flex;
+        align-items: center;
+        padding: 8px;
+    }
+
+    .tab-ticket-container tr {
+        margin-bottom: 1rem;
+    }
+
+    .tab-ticket-container tr + .tab-ticket-container td {
+        padding-left: 10px;
+    }
+
+    .tab-ticket-container tr + .tab-ticket-container td::before {
+        display: none;
+    }
+}
